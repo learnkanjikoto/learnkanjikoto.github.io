@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">kanjikoto mark (black, s1)</title>
+  <circle cx="128" cy="128" r="109" fill="#fbfbf7"/>
+  <path fill="#2a9d5c" d="M38.9 189.92H217.1A108.5 108.5 0 0 1 196.77 211.92H59.23A108.5 108.5 0 0 1 38.9 189.92Z"/>
+  <path fill="#1c1f24" d="M90.13 177.92V140.47H165.75V177.92ZM73.88 103.48V90.29H182.12V103.48ZM90.6 136.34V123.98H165.28V136.34ZM90.6 119.97V107.61H165.28V119.97ZM90.6 86.29V73.92H165.28V86.29ZM108.39 164.38H147.61V154.01H108.39Z"/>
+  <path fill="#1c1f24" fill-rule="evenodd" d="M8 128A120 120 0 1 1 248 128A120 120 0 1 1 8 128ZM20 128A108 108 0 1 1 236 128A108 108 0 1 1 20 128Z"/>
+</svg>
